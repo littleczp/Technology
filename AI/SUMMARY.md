@@ -11,8 +11,8 @@
 
 ## Application
 
+* [Claude](application/claude.md)
 * [Browser Use](application/browser-use.md)
-* [Clawdbot](application/clawdbot.md)
 
 ## Image
 
@@ -20,7 +20,6 @@
 
 ## Video
 
-* [Sora](video/sora.md)
 * [ASR](video/asr.md)
 * [TTS](video/tts.md)
 
