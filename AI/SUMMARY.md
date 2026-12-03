@@ -31,11 +31,3 @@
 * [什么是机器翻译](ji-yu-gpt3chatgptgpt4-deng-transformer-jia-gou-de-zi-ran-yu-yan-chu-li/shen-me-shi-ji-qi-fan-yi.md)
 * [GPT-3](ji-yu-gpt3chatgptgpt4-deng-transformer-jia-gou-de-zi-ran-yu-yan-chu-li/gpt-3.md)
 * [Transformer视觉模型](ji-yu-gpt3chatgptgpt4-deng-transformer-jia-gou-de-zi-ran-yu-yan-chu-li/transformer-shi-jue-mo-xing.md)
-
-## Machine Learning
-
-* [聚类](machine-learning/ju-lei/README.md)
-  * [K-means clustering](machine-learning/ju-lei/k-means-clustering.md)
-* [Math](machine-learning/math/README.md)
-  * [期望值](machine-learning/math/qi-wang-zhi.md)
-  * [交叉验证](machine-learning/math/jiao-cha-yan-zheng.md)
